@@ -1,0 +1,24 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build File Explorer",
+      "type": "shell",
+      "command": "g++",
+      "args": [
+        "explorer.cpp",
+        "-o",
+        "explorer.exe",
+        "-std=c++17",
+        "-static",
+        "-mconsole"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": ["$gcc"],
+      "detail": "Compile C++ File Explorer using MinGW"
+    }
+  ]
+}
